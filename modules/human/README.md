@@ -1,6 +1,6 @@
 # Human 人类
 人类身体的模块化组装素材。<br>
-![human_walk_s_preview](human_walk_s_preview.png)![human_walk_w_preview](human_walk_w_preview.png)![human_walk_n_preview](human_walk_n_preview.png)![human_walk_e_preview](human_walk_e_preview.png)
+![human_walk_e_preview](human_walk_e_preview.png)![human_walk_n_preview](human_walk_n_preview.png)![human_walk_s_preview](human_walk_s_preview.png)![human_walk_w_preview](human_walk_w_preview.png)
 
 ## List 列表
 
